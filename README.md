@@ -21,3 +21,6 @@ python hello.py
 - Repository management
 - Commit history
 - GitHub workflow
+
+## Author
+Created as part of my AI/ML learning journey.
